@@ -132,12 +132,3 @@ The fine-tuned model achieved Top-1 Accuracy: **87%**
 
 It is important to note that the "misclassified" labels are closely related to the true labels or appears as well in the picture, as illustrated within the red square. Specifically, the fine-tuned model identified bikinis in the image, whereas the true label was sunglasses.
 
-Dataset source: [Stanford - CS231n ZIP](http://cs231n.stanford.edu/tiny-imagenet-200.zip)
-
----
-
-## Conclusion
-
-Feel free to explore the projects and adapt the code for your own datasets. Contributions and suggestions are welcome!
-
-Next Repository will be RNN-s!:)
